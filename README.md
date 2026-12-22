@@ -126,6 +126,26 @@ Possible applications:
 - Spotting gaps between the design's variables and the code's token scale
 - Saving Dev Mode MCP quota on teams that read a lot of frames
 
+### [do-task](do-task/SKILL.md)
+
+Writes a piece of work up as a task ready to paste into a tracker: a bold title prefixed with the project name, a one-sentence instruction in user-visible terms, and an estimate in whole hours. With no arguments it covers what the current session built and agreed, read from the conversation and the commits; if you list items, it writes one task for each. Your own hour figure is used when you give one. It only outputs the text and doesn't create anything in a tracker unless you ask. It runs only when invoked (`/do-task`).
+
+Example:
+
+> /do-task
+
+> **Storefront: Connect the Product, Cart, Order and Account pages to the API**
+>
+> Connect the Product, Cart, Order and Account pages to the API in place of mock data, give Orders and Returns public IDs.
+>
+> Estimate: 8h
+
+Possible applications:
+
+- Creating the ticket for work that was done before anyone wrote one
+- Turning a quick list of to-dos into consistently worded tasks
+- Keeping titles, descriptions and estimates in one format across projects
+
 ## Layout
 
 ```
