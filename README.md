@@ -146,6 +146,28 @@ Possible applications:
 - Turning a quick list of to-dos into consistently worded tasks
 - Keeping titles, descriptions and estimates in one format across projects
 
+### [consult](consult/SKILL.md)
+
+Asks another AI model for a second opinion through its command-line tool on your computer, then checks the answer before reporting it. You name the model (Gemini, GPT, Grok, Qwen, Mistral, a fresh Claude, or anything set up in OpenCode); it never picks one for you. It writes a brief folder with copies of only the files the model needs, leaving out secrets and personal data, and runs the CLI in a read-only mode with a 30-minute limit. Every finding is then checked against the real files and marked real, false alarm or unclear, and nothing is changed on the other model's word alone. The CLI has to be installed and signed in already; the skill never installs anything. The model names and flags in it are from December 2026, and only the Gemini command has been proven in use.
+
+Example:
+
+> /consult gemini the retry logic in the upload queue
+
+> **One real bug, one false alarm.**
+>
+> - Real, high: `queue.ts:88` retries a failed upload without resetting its offset, so the second attempt sends a truncated file. Fix: reset the offset before re-queuing.
+> - False alarm: "no retry limit". The limit is set in `config.ts`, which wasn't in the brief.
+>
+> Took 6 minutes. Brief and raw answer: `consult-gemini-2026-12-22/`
+
+Possible applications:
+
+- Getting an independent review of a plan or a risky change before acting on it
+- Checking an answer you aren't sure about with a model that hasn't seen the conversation
+- Comparing options on an open design question
+- Reviewing a physical part or wiring plan before building it
+
 ## Layout
 
 ```
