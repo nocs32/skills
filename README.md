@@ -188,4 +188,4 @@ The skills here are generic and meant to be adapted to your own projects and con
 
 ## License
 
-[MIT](LICENSE)
+[MIT with the Commons Clause](LICENSE). You can use, change and share these skills, including at work, but you can't sell them, or a product or service whose value comes mostly from them.

@@ -75,4 +75,5 @@ Requires Python 3.9+ and no third-party packages. A full Figma URL works anywher
 
 ## Licence
 
-MIT
+MIT with the Commons Clause: free to use, change and share, but not to sell. Full text in the
+[LICENSE](https://github.com/nocs32/skills/blob/main/LICENSE) file.

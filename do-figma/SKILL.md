@@ -1,7 +1,7 @@
 ---
 name: do-figma
 description: Implement or audit a UI component against a Figma design. Use whenever a Figma link, node id, or design frame is given and the task is to build the component, check that existing code matches the design, or fix visual drift — "implement this design", "match the Figma", "does this component match the design", "here's the frame". Reads frames through the Figma REST API rather than burning the metered Dev Mode MCP quota.
-license: MIT
+license: MIT with Commons Clause
 ---
 
 # Implementing a Figma component
